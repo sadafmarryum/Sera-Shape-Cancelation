@@ -1,0 +1,24 @@
+{
+  "name": "sera-shape-cancelation-module",
+  "version": "1.0.0",
+  "description": "Browserbase + Stagehand server for Shape Cancelation",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "sera-shape-cancelation-module.js"
+  },
+  "dependencies": {
+    "@browserbasehq/stagehand": "latest",
+    "express": "^4.18.2",
+    "playwright-core": "latest"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
